@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="36x36" href="./images/favicon.png">
+
+    <title>web_guide</title>
+
+    <!-- CSS 연결 -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pageon-cursor.css">
+
+</head>
+
+<body>
+
+    <div id="wrap">
+
+        <!-- 웹 가이드 시작 -->
+        <div class="guide">
+
+            <img src="./images/cover.png" alt="cover">
+            <img src="./images/guide_1.png" alt="guide_1">
+            <img src="./images/guide_2.png" alt="guide_2">
+            <img src="./images/guide_3.png" alt="guide_3">
+            <img src="./images/sub_guide.png" alt="sub_guide">
+            <img src="./images/sub_guide_2.png" alt="sub_guide_2">
+            <img src="./images/sub_guide_22.png" alt="sub_2_guide_22
+            ">
+
+
+        </div>
+        <!-- 웹 가이드 끝 -->
+        <div class="top">
+            <a href="#" id="topBtn">
+                <img src="./images/top.png" alt="top">
+            </a>
+        </div>
+    </div> <!-- #wrap 끝 -->
+
+
+    <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.3/jquery.min.js"></script>
+    <script src="js/jquery-1.12.3.js"></script>
+    <script src="js/sub_script.js"></script>
+
+    <script src="js/mouse-follower.js" defer></script>
+
+    <script>
+        document.getElementById("topBtn").addEventListener("click", function (e) {
+            e.preventDefault();
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+</body>
+
+
+</html>
